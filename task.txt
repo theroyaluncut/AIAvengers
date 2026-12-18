@@ -2,6 +2,8 @@ Problem Statement :
 -----------------------
 
 
+Constraints:
+------------------------
 
 Data Consideration : 
 ------------------------
