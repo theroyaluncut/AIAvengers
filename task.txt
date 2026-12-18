@@ -5,10 +5,12 @@ Problem Statement :
 
 Data Consideration : 
 ------------------------
+Access to earning transcripts, financial statements, market news article in text and HTML format, licensed financial data APIs for real-time metric, internal research notes, and metadata for indexing. Data preprocessing includes text normalization, entity recognition and sentiment tagging. Privacy consideration ensure proprietary data is kept confidential. Synthetic datasets can simulate document structures for development.
 
-
-
+Consider using synthetic or anonymized data where appropriate. Ensure data quality and relevant to the problem context.
 
 Solution Expectations : 
 -------------------------
+An interactive AI assistant featuring document upload capabilities, real time summarization of financial reports with key metric extraction, sentiment analysis dashboard, and a conversational interface for analyst queries. Integration with financial APIs, provide live data enrichment. The interface supports filtering by sector and date. Success demonstrated by 85% + summary accuracy and at least 40% reduction in report preparation time, validated via user testing and feedback.
+Feel free to explore creative solutions that align with the problem context and objectives.
 
