@@ -1,9 +1,21 @@
-Problem Statement :
------------------------
+Problem Statement
+-----------------
+A global investment firm employs numerous research analysts covering multiple sectors and markets. Analysis sift through thousands of documents and real time news feeds to prepare daily reports for portfolio managers and clients. The current workflow depends heavily on manual reading, note taking and basic keyword search tools. This results in delayed report production and inconsistent depth of analysis. There is a pressing need for a tool that can accelerate information digestion, provide on-demand AI-generated summaries, and dynamically answer analyst queries to support rapid, informed decision making.
 
+    Current Challenges                                  --->     Business/Delivery Impact
+-------------------------------------                           -------------------------------
+1. High Volume of complex financial                            1.Delayed insights leading to missed market  
+   documents with tight reporting deadlines                    opportunities
+2. Manual extraction and synthesis prone to                    2.Inconsistent quality and potential misinformation  
+   human error and bias                                            
+3. Limited tools for interactive querying and                  3.Reduced analyst productivity and increased cognitive load 
+   contextual understanding
+4. Diverse data formats and sources complicated                4.Fragmented research outputs and workflow inefficiencies 
+   integration
 
-Constraints:
-------------------------
+Constraints
+--------------
+Compliance with financial data handling regulations and firm's data security policies, Integration limited to licensed financial data APIS (e.g. Bloomberg, Refinitiv) and internal research databased. No external sharing of proprietary research content. UI must secure authentication and role based access. Performance constraints to deliver real-time responses under high user load.
 
 Data Consideration : 
 ------------------------
